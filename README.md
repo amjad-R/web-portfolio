@@ -6,6 +6,8 @@ On each one I did the build end to end: theme setup and customisation, page layo
 
 The first five are client sites that went live. The builds at the end were made to a brief with demo content and are labelled as such. Screenshots are from April 2025.
 
+The same sites, with case studies, are on my website: [amjadbenessafi.com](https://amjadbenessafi.com/web-development/)
+
 ## Client sites
 
 ### Riad Kakao
@@ -81,9 +83,9 @@ Made-to-measure tours of southern Morocco with licensed drivers. Tours are group
 
 ### RankUp
 
-Site of the digital marketing agency I worked at. [rankuplus.com](https://rankuplus.com/)
+Site of the digital marketing agency I worked at. The agency has changed the design since, and the screenshots show the version I built.
 
-PageSpeed Insights scores of the live site:
+PageSpeed Insights scores:
 
 | | Performance | Accessibility | Best Practices | SEO |
 |---|---|---|---|---|
